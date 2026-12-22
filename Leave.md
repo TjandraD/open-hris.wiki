@@ -86,6 +86,37 @@ The same request posts a second row for 3 and 4 January 2028. If the 2028 `grant
 - Cancelling a pending request posts no ledger row.
 - Cancelling leave that spans two years must return the days to each year.
 
+## Screens
+
+All people, companies and numbers are fake. Each title links to its HTML file. To click through the pages, clone the repository and open `design/index.html` in a browser.
+
+**[Leave requests](https://github.com/TjandraD/open-hris/blob/main/design/leave-requests.html).** HR sees every request, and decides only when the employee has no manager.
+
+[<img src="https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/leave-requests.png" alt="Leave requests screen" width="800">](https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/leave-requests.png)
+
+### On a phone
+
+| Screen | What to notice |
+|---|---|
+| <a href="https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/my-leave.png"><img src="https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/my-leave.png" alt="My leave screen" width="240"></a> | **[My leave](https://github.com/TjandraD/open-hris/blob/main/design/my-leave.html)**<br>The balance is the last line of its own ledger. |
+| <a href="https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/request-leave.png"><img src="https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/request-leave.png" alt="Request leave screen" width="240"></a> | **[Request leave](https://github.com/TjandraD/open-hris/blob/main/design/request-leave.html)**<br>The date strip shows which days count, and the line above the button shows what is left. |
+| <a href="https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/request-leave-refused.png"><img src="https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/request-leave-refused.png" alt="Request refused screen" width="240"></a> | **[Request refused](https://github.com/TjandraD/open-hris/blob/main/design/request-leave-refused.html)**<br>The page explains the refusal and keeps the input. |
+| <a href="https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/team-leave.png"><img src="https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/team-leave.png" alt="Team leave screen" width="240"></a> | **[Team leave](https://github.com/TjandraD/open-hris/blob/main/design/team-leave.html)**<br>A manager decides, with the balance after approval beside each request. |
+| <a href="https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/my-leave-empty.png"><img src="https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/my-leave-empty.png" alt="First visit screen" width="240"></a> | **[First visit](https://github.com/TjandraD/open-hris/blob/main/design/my-leave-empty.html)**<br>A new employee sees the grant and no requests yet. |
+
+<details>
+<summary>More screens and states</summary>
+
+**[One employee's leave](https://github.com/TjandraD/open-hris/blob/main/design/employee-leave.html).** HR reads the ledger and adds an adjustment with a note.
+
+[<img src="https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/employee-leave.png" alt="One employee's leave screen" width="800">](https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/employee-leave.png)
+
+**[Leave types](https://github.com/TjandraD/open-hris/blob/main/design/leave-types.html).** Each leave type has a name and its days a year.
+
+[<img src="https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/leave-types.png" alt="Leave types screen" width="800">](https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/leave-types.png)
+
+</details>
+
 ## Open questions
 
 - Should a mid-year joiner get a pro-rata grant? v1 gives the full grant, and HR corrects it with an `adjustment`.

@@ -63,6 +63,18 @@ Departments and positions arrive in issue 4. Job assignments arrive with employe
 - Two assignments for one employee cannot share an `effective_from`.
 - An employee with no manager is valid. An HR admin approves their leave.
 
+## Screens
+
+All people, companies and numbers are fake. Each title links to its HTML file. To click through the pages, clone the repository and open `design/index.html` in a browser.
+
+**[Departments](https://github.com/TjandraD/open-hris/blob/main/design/departments.html).** A flat list. The panel renames a department and shows some of its employees.
+
+[<img src="https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/departments.png" alt="Departments screen" width="800">](https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/departments.png)
+
+**[Positions](https://github.com/TjandraD/open-hris/blob/main/design/positions.html).** The same pattern as departments.
+
+[<img src="https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/positions.png" alt="Positions screen" width="800">](https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/positions.png)
+
 ## Open questions
 
 - What happens when HR deletes a department or position that a job assignment uses?

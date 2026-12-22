@@ -84,6 +84,35 @@ Only an HR admin can upload, preview, confirm or cancel an import. The `employee
 - A manager may appear lower in the file than the employee who reports to them.
 - A file with an unknown department or position is invalid. The import does not create them.
 
+## Screens
+
+All people, companies and numbers are fake. Each title links to its HTML file. To click through the pages, clone the repository and open `design/index.html` in a browser.
+
+**[Errors](https://github.com/TjandraD/open-hris/blob/main/design/import-errors.html).** Rows are numbered as in a spreadsheet, so row 1 holds the column names. Cell values never show.
+
+[<img src="https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/import-errors.png" alt="Errors screen" width="800">](https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/import-errors.png)
+
+**[Ready to confirm](https://github.com/TjandraD/open-hris/blob/main/design/import-ready.html).** The button names the effect. Nothing is saved before it.
+
+[<img src="https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/import-ready.png" alt="Ready to confirm screen" width="800">](https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/import-ready.png)
+
+<details>
+<summary>More screens and states</summary>
+
+**[Start an import](https://github.com/TjandraD/open-hris/blob/main/design/import-start.html).** The steps, the 12 columns and the upload.
+
+[<img src="https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/import-start.png" alt="Start an import screen" width="800">](https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/import-start.png)
+
+**[Checking](https://github.com/TjandraD/open-hris/blob/main/design/import-checking.html).** HR can leave the page while the check runs.
+
+[<img src="https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/import-checking.png" alt="Checking screen" width="800">](https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/import-checking.png)
+
+**[Done](https://github.com/TjandraD/open-hris/blob/main/design/import-done.html).** The file is gone, and nobody received an invitation.
+
+[<img src="https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/import-done.png" alt="Done screen" width="800">](https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/import-done.png)
+
+</details>
+
 ## Open questions
 
 - Which state follows when saving fails, for example because data changed after the check?

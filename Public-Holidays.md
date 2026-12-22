@@ -63,6 +63,23 @@ That last rule keeps the ledger stable. Suppose HR adds a holiday inside leave t
 - A request that crosses a year uses the holidays of both years.
 - A company with no list simply subtracts nothing.
 
+## Screens
+
+All people, companies and numbers are fake. Each title links to its HTML file. To click through the pages, clone the repository and open `design/index.html` in a browser.
+
+**[Public holidays and working week](https://github.com/TjandraD/open-hris/blob/main/design/public-holidays.html).** HR adds, corrects and deletes holidays, and sets the working days.
+
+[<img src="https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/public-holidays.png" alt="Public holidays and working week screen" width="800">](https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/public-holidays.png)
+
+<details>
+<summary>More screens and states</summary>
+
+**[A year with no holidays](https://github.com/TjandraD/open-hris/blob/main/design/public-holidays-empty.html).** The page shows what a missing holiday costs.
+
+[<img src="https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/public-holidays-empty.png" alt="A year with no holidays screen" width="800">](https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/public-holidays-empty.png)
+
+</details>
+
 ## Open questions
 
 - Who can change `working_days` and `time_zone`? The permission table does not say.

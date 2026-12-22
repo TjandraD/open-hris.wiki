@@ -54,6 +54,39 @@ The invitation stores a digest of its token, an expiry time and an acceptance ti
 - A future-dated job assignment gives no rights until its date arrives.
 - One user can be an HR admin in one company and an employee in another.
 
+## Screens
+
+All people, companies and numbers are fake. Each title links to its HTML file. To click through the pages, clone the repository and open `design/index.html` in a browser.
+
+**[Invitations](https://github.com/TjandraD/open-hris/blob/main/design/invitations.html).** An HR admin sends an invitation and sees which ones wait, expired or were accepted.
+
+[<img src="https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/invitations.png" alt="Invitations screen" width="800">](https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/invitations.png)
+
+**[Choose a company](https://github.com/TjandraD/open-hris/blob/main/design/choose-company.html).** Only a person with several memberships sees this page.
+
+[<img src="https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/choose-company.png" alt="Choose a company screen" width="800">](https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/choose-company.png)
+
+### On a phone
+
+| Screen | What to notice |
+|---|---|
+| <a href="https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/accept-invitation.png"><img src="https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/accept-invitation.png" alt="Accept an invitation screen" width="240"></a> | **[Accept an invitation](https://github.com/TjandraD/open-hris/blob/main/design/accept-invitation.html)**<br>A new person chooses a password. |
+| <a href="https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/accept-invitation-existing.png"><img src="https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/accept-invitation-existing.png" alt="Join a second company screen" width="240"></a> | **[Join a second company](https://github.com/TjandraD/open-hris/blob/main/design/accept-invitation-existing.html)**<br>A person who already has a login signs in to add the company. |
+| <a href="https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/accept-invitation-expired.png"><img src="https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/accept-invitation-expired.png" alt="Expired invitation screen" width="240"></a> | **[Expired invitation](https://github.com/TjandraD/open-hris/blob/main/design/accept-invitation-expired.html)**<br>The page sends the person back to their HR admin. |
+
+<details>
+<summary>More screens and states</summary>
+
+**[Sign in](https://github.com/TjandraD/open-hris/blob/main/design/sign-in.html).** There is no sign-up link, because people join by invitation only.
+
+[<img src="https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/sign-in.png" alt="Sign in screen" width="800">](https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/sign-in.png)
+
+**[Sign in: refused](https://github.com/TjandraD/open-hris/blob/main/design/sign-in-error.html).** The message does not say whether the email or the password is wrong.
+
+[<img src="https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/sign-in-error.png" alt="Sign in: refused screen" width="800">](https://raw.githubusercontent.com/wiki/TjandraD/open-hris/images/sign-in-error.png)
+
+</details>
+
 ## Open questions
 
 - How long does an invitation stay valid?
